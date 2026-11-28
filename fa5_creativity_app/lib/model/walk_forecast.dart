@@ -34,7 +34,7 @@ class WalkForecast {
     final times = (hourly['time'] as List<dynamic>?) ?? [];
     final temps = (hourly['temperature_2m'] as List<dynamic>?) ?? [];
     final feels = (hourly['apparent_temperature'] as List<dynamic>?) ?? [];
-    final humidities = (hourly['relative_humidity'] as List<dynamic>?) ?? [];
+    final humidities = (hourly['relative_humidity_2m'] as List<dynamic>?) ?? [];
     final rains = (hourly['precipitation_probability'] as List<dynamic>?) ?? [];
     final winds = (hourly['wind_speed_10m'] as List<dynamic>?) ?? [];
     final uvs = (hourly['uv_index'] as List<dynamic>?) ?? [];

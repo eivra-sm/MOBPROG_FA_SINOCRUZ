@@ -54,7 +54,7 @@ class HourlySlot {
 
     score -= rainProbability * 0.55;
 
-    if (windSpeedKmh < 18.0) {
+    if (windSpeedKmh > 18.0) {
       score -= (windSpeedKmh - 18.0) * 1.2;
     }
 
